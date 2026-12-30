@@ -29,17 +29,43 @@ Review the study guide PDF and practice with the demo projects.
 - Garbage Collection
 
 ### What I Learned
+ 
+   topic to remember in chapter 1
+1. Java starts execution from main().
 
-- Java source file structure
-- Compilation vs Execution
-- Compiler Thinking vs JVM Thinking
-- Package and Import rules
-- Variable lifetime and default values
-- Scope and initialization rules
-- Constructor behavior
-- Object creation and Garbage Collection
-- Oracle OCA exam traps and common mistakes
+2. Standard main:
+   public static void main(String[] args)
 
+3. args starts at index 0.
+
+4. java.lang is automatically imported.
+
+5. import java.util.*
+   does NOT include child packages.
+
+6. Wildcard imports classes,
+   not methods or fields.
+
+7. Primitive variables hold values.
+
+8. Reference variables hold references
+   and can be null.
+
+9. Instance variables get default values.
+
+10. Local variables do NOT get default values.
+
+11. Identifier cannot start with a number.
+
+12. 010 → octal
+    0x10 → hexadecimal
+    0b10 → binary
+
+13. Class = blueprint.
+    Object = instance of class.
+
+14. Scope determines where a variable
+    can be accessed.
 ---
 
 **Status:** ✅ Completed
